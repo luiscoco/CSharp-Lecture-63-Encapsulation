@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\bin\Debug\net10.0\EncapsulationDemo04.exe
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\bin\Debug\net10.0\EncapsulationDemo04.deps.json
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\bin\Debug\net10.0\EncapsulationDemo04.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\bin\Debug\net10.0\EncapsulationDemo04.dll
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\bin\Debug\net10.0\EncapsulationDemo04.pdb
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.dll
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\refint\EncapsulationDemo04.dll
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.pdb
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\EncapsulationDemo04.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 63 Encapsulation\EncapsulationDemo04\obj\Debug\net10.0\ref\EncapsulationDemo04.dll
